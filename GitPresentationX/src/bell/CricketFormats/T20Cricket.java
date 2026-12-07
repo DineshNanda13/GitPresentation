@@ -17,6 +17,8 @@ public class T20Cricket extends OdiCricket{
 		t20Leagues();
 		odi_T20Cricket.testCricketResults();
 		odi_T20Cricket.cricketResults();
+		odi_T20Cricket.numberOfPlayers();
+		odi_T20Cricket.ballColor();
 		
 	}
 }

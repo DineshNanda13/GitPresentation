@@ -11,6 +11,11 @@ public class OdiCricket extends TestCricket{
 	public void cricketResults() {
 		System.out.println("Win, lose & no draw is possible in Odi & T20");
 	}
+	public void ballColor() {
+		super.ballColor();
+		System.out.println("In ODI or T20 cricket, the color of the ball is white");
+	}
+	
 
 	public static void main(String[] args) {}
 

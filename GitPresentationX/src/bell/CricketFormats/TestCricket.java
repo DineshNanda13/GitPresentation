@@ -8,6 +8,14 @@ public class TestCricket {
 	public void testCricketResults() {
 		System.out.println("Win, lose or Draw is possible in Test cricket");
 	}
+	
+	public void numberOfPlayers() {
+		System.out.println("In every format, number of players allowed to play are 11");
+	}
+	
+	public void ballColor() {
+		System.out.println("In Test cricket, the color of the ball is red or pink");
+	}
 
 	public static void main(String[] args) {}
 
