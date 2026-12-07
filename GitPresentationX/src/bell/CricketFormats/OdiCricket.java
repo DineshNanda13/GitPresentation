@@ -8,6 +8,9 @@ public class OdiCricket extends TestCricket{
 	public void noBallRule() {
 		System.out.println("There is a free hit in both ODI and a T20 match");
 	}
+	public void cricketResults() {
+		System.out.println("Win, lose & no draw is possible in Odi & T20");
+	}
 
 	public static void main(String[] args) {}
 
