@@ -16,6 +16,9 @@ public class TestCricket {
 	public void ballColor() {
 		System.out.println("In Test cricket, the color of the ball is red or pink");
 	}
+	public void cricketJerseys() {
+		System.out.println("In Test cricket, players wear white jerseys");
+	}
 
 	public static void main(String[] args) {}
 
